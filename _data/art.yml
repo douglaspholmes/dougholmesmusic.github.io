@@ -1,6 +1,8 @@
 # Captions for the art gallery (/art/).
 # Key = image filename in art/img and art/thumbs, without ".jpg".
 # Images not listed here show no caption.
+# Optional crop: which part of the picture the gallery thumbnail shows
+# (top, bottom, left, right, or e.g. "center 37%"); default is the center.
 
 2026e_finSunset:
   title: Fin at Sunset
@@ -8,6 +10,7 @@
 2026d_miniArt:
   title: JP Mini Art
   year: 2026
+  crop: top
 2026c_mikesRB:
   title: Mike's Roast Beef
   year: 2026
@@ -26,21 +29,25 @@
 2025a_multiinstrumentalist:
   title: Multiinstrumentalist
   year: 2025
+  crop: top
 2015_spellOfArabia:
   title: Spell of Arabia
   year: 2015
 2012b_tilapia:
   title: Tilapia
   year: 2012
+  crop: center 37%
 2012a_bluePine:
   title: Blue Pine
   year: 2012
+  crop: top
 2011_whiteBarn:
   title: White Barn
   year: 2011
 2011_pines:
   title: Pines
   year: 2011
+  crop: top
 2011_barnWithFlower:
   title: Barn with Flower
   year: 2011
@@ -50,12 +57,15 @@
 2010_car in cuba:
   title: Car in Cuba
   year: 2010
+  crop: bottom
 2010_a man reading:
   title: A Man Reading
   year: 2010
+  crop: bottom
 2006_boat:
   title: Boat
   year: 2006
+  crop: left
 1999_flowers:
   title: Flowers
   year: 1999

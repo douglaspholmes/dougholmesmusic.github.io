@@ -11,7 +11,7 @@
            {% if art %}{% assign label = art.title | append: " (" | append: art.year | append: ")" %}{% else %}{% assign label = filename %}{% endif %}
        <figure class="box">
          <div class="click-to-enlarge">
-           <img src="{{ file.path | relative_url }}" data-full="{{ img_path | relative_url }}" alt="{{ label | escape }}" title="{{ label | escape }}" class="img-gallery" loading="lazy" />
+           <img src="{{ file.path | relative_url }}" data-full="{{ img_path | relative_url }}" alt="{{ label | escape }}" title="{{ label | escape }}" class="img-gallery"{% if art.crop %} style="object-position: {{ art.crop }}"{% endif %} loading="lazy" />
          </div>
          {% if art %}<figcaption class="gallery-caption"><cite>{{ art.title }}</cite> ({{ art.year }})</figcaption>{% endif %}
        </figure>
