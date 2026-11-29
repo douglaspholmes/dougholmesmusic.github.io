@@ -47,3 +47,10 @@
     line-height: 1.3;
     cite { font-style: italic; }
 }
+
+/* menu sub-items (e.g. videos, various melodies under MUSIC) */
+.navigation li.navigation_sub {
+    padding-left: 1.2em;
+    text-transform: lowercase;
+    font-size: 0.9em;
+}

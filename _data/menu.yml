@@ -4,20 +4,22 @@ menu_pages:
   category: discography
   tooltip: Music tooltip
 
-- title: ART
-  url: /art/
-  category: art
-  tooltip: Art tooltip
-
-- title: VIDEOS
+- title: videos
   url: /videos/
   category: videos
   tooltip: Videos tooltip
+  submenu: true
 
 - title: various melodies
   url: /various/
   category: various
   tooltip: various tooltip
+  submenu: true
+
+- title: ART
+  url: /art/
+  category: art
+  tooltip: Art tooltip
 
 description: 
 - about: doug holmes is an independent artist based in boston. his music is a mix of psychedelic garage rock and cosmic americana. 
