@@ -12,7 +12,7 @@
         </div>
         <ul class="navigation">
             {% for menu_item in site.data.menu.menu_pages %}
-            <li>
+            <li{% if menu_item.submenu %} class="navigation_sub"{% endif %}>
                 <a href="{{ menu_item.url | relative_url }}" category="{{ menu_item.category }}" title="{{ menu_item.tooltip }}"
                 {% if menu_item.category == page.category or page.categories contains menu_item.category %}
                     class="selected"
