@@ -33,7 +33,7 @@
                 };
                 const newImage = document.createElement("img");
                 newImage.classList.add("modal__picture-zoomed--image");
-                newImage.setAttribute("src", src.value);
+                newImage.setAttribute("src", img.dataset.full || src.value);
                 modal.classList.add("modal__picture-zoomed", "hidden");
                 // modal.style.backgroundImage = `URL("${src.value}")`;
                 modal.addEventListener("click", removeModal);
