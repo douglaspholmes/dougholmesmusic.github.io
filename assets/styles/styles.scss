@@ -34,3 +34,8 @@
     transform: scale(1.05);
     }
 }
+
+/* gallery thumbnails fill their grid cell instead of shrinking to fit */
+.box .click-to-enlarge {
+    width: 100%;
+}
