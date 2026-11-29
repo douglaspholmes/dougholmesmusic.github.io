@@ -1,5 +1,5 @@
   <div class="image-gallery">
-    {% assign sorted = site.static_files | sort: 'date' | reverse %}
+    {% assign sorted = site.static_files | sort: 'name' | reverse %}
     {% for file in sorted %}
      {% assign include_folder = '/art/thumbs/' %}   
       {% if file.path contains include_folder %}
