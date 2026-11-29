@@ -4,6 +4,7 @@ title: Mono No Aware
 artist: Doug Holmes
 description: A pandemic project of indie folk songs reflecting on middle age. Recorded to tape on an 8-track reel-to-reel in Boston.
 image: assets/img/monoNoAware-cover.png
+thumbnail: assets/img/thumbs/monoNoAware-cover.jpg
 type: LP
 musicians: doug holmes
 mastering: Erik Peabody, <a href="https://www.vikingguitar.com/">Viking Guitar Productions</a>

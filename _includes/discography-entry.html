@@ -8,7 +8,12 @@
                         {% if include.currPost.image_alt %}
                         alt="{{ include.currPost.image_alt }}"
                         {% endif %}
+                        {% if include.currPost.thumbnail %}
+                        src="{{ include.currPost.thumbnail | relative_url }}"
+                        data-full="{{ include.currPost.image | relative_url }}"
+                        {% else %}
                         src="{{ include.currPost.image | relative_url }}"
+                        {% endif %}
                         {% if include.currPost.responsiveImage %}
                         srcset="{% for img in include.currPost.responsiveImage %}{{ img.src | relative_url }} {{ img.size }}w{% if forloop.last == false %},{% endif %}{% endfor %}"
                         sizes="30vw"

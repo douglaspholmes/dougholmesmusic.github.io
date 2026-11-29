@@ -4,6 +4,7 @@ title: Boston Sand & Gravel
 artist: Paperwaves
 description: Psychadelic downtempo chamber rock.
 image: assets/img/paperwaves-bsag-sm.jpg
+thumbnail: assets/img/thumbs/paperwaves-bsag-sm.jpg
 type: LP
 musicians: doug holmes
 mastering: Jeff Lipton at <a href="https://www.peerlessmastering.com/">Peerless Mastering</a>, Boston, MA. Assistant Mastering Engineer - Costanza Tinti

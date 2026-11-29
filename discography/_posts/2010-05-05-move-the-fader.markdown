@@ -4,6 +4,7 @@ title: Move the Fader
 artist: Another Hundred Miles
 description: Lonesome cowpunk, dusted ambitions, railroad beats, and broken hearts.
 image: assets/img/ahm-mtf-cover.jpg
+thumbnail: assets/img/thumbs/ahm-mtf-cover.jpg
 type: LP
 musicians: doug holmes, dan maynard
 mastering: Scott Hull, <a href="https://www.masterdisk.com/scott-hull">Masterdisk</a>
