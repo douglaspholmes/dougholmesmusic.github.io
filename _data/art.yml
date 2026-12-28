@@ -4,6 +4,9 @@
 # Optional crop: which part of the picture the gallery thumbnail shows
 # (top, bottom, left, right, or e.g. "center 37%"); default is the center.
 
+2026f_allIn:
+  title: All In
+  year: 2026
 2026e_finSunset:
   title: Fin at Sunset
   year: 2026
