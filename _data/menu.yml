@@ -4,6 +4,12 @@ menu_pages:
   category: discography
   tooltip: Music tooltip
 
+- title: albums
+  url: /
+  category: discography
+  tooltip: Albums
+  submenu: true
+
 - title: videos
   url: /videos/
   category: videos
