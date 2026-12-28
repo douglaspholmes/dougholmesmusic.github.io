@@ -16,7 +16,7 @@ menu_pages:
   tooltip: Videos tooltip
   submenu: true
 
-- title: various melodies
+- title: b-sides
   url: /various/
   category: various
   tooltip: various tooltip
